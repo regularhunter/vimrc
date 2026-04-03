@@ -1,3 +1,5 @@
+" SPDX-License-Identifier: CC0-1.0
+
 " Faster update time (default: 4000 ms)
 set updatetime=100
 
